@@ -1,4 +1,4 @@
-package guru.qa;
+package com.mikeysoll;
 
 public class Main {
   public static void main(String[] args) {

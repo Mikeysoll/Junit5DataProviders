@@ -1,4 +1,4 @@
-package guru.qa.data;
+package com.mikeysoll.data;
 
 public enum Language {
   RU("ЧТО ТАКОЕ SELENIDE?"),
